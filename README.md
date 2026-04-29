@@ -15,6 +15,12 @@ A simple, mobile-first profile card featuring social media links. This project f
 
 ---
 
+## 🔗 Live Demo
+
+- [Live URL](https://iibrahimx.github.io/iotbtech-social-links-profile/)
+
+---
+
 ## 🛠️ Built With
 
 - **HTML5** - Structure and semantics.
